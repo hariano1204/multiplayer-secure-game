@@ -1,0 +1,35 @@
+Desde esta repo debo:
+Juego multijugador seguro en tiempo real
+Desarrolla un juego multijugador 2D en tiempo real usando la API HTML Canvas y Socket.io, con una funcionalidad similar a la siguiente: https://secure-real-time-multiplayer-game.freecodecamp.rocks/ .
+Crear un juego multijugador seguro en el que cada jugador pueda mover su avatar, haya al menos un objeto coleccionable y el rango de los jugadores se calcule en función de su puntuación.
+
+Asegúrate de que tu juego sea seguro! Incluye estas medidas de seguridad:
+
+El cliente no debería poder adivinar/oler el tipo MIME
+Prevenir ataques XSS
+No almacene en caché nada del sitio web en el cliente
+Los encabezados indican que el sitio funciona conPHP 7.4.3
+Nota : helmet@^3.21.3Es necesario para las historias de usuario. Esto significa que deberá consultar la versión anterior de la documentación de Helmet para obtener información sobre cómo crear las historias de usuario.
+
+y los puntos a realizar son los siguientes:
+Espera :1. Puedes proporcionar tu propio proyecto, no la URL de ejemplo.
+Espera :2. Varios jugadores pueden conectarse a un servidor y jugar.
+Espera :3. Cada jugador tiene un avatar.
+Espera :4. Cada jugador está representado por un objeto creado por la Playerclase en Player.mjs.
+Espera :5. Como mínimo, cada objeto de jugador debe contener un id, un score, y xunas ycoordenadas únicas que representen la posición actual del jugador.
+Espera :6. El juego tiene al menos un tipo de objeto coleccionable. Completa la Collectibleclase Collectible.mjspara implementarlo.
+Espera :7. Como mínimo, cada objeto coleccionable creado por la Collectibleclase debe contener un id, un value, y xunas ycoordenadas únicas que representen la posición actual del objeto.
+Espera :8. Los jugadores pueden usar WASD o las flechas de dirección para mover su avatar. Completa el movePlayermétodo Player.mjspara implementarlo.
+Espera :9. El movePlayermétodo debe aceptar dos argumentos: una cadena de "arriba", "abajo", "izquierda" o "derecha", y un número que indique la cantidad de píxeles que debe cambiar la posición del jugador. movePlayerDebe ajustar las coordenadas xy ydel objeto del jugador desde el que se llama.
+Espera :10. La puntuación del jugador debe usarse para calcular su clasificación entre los demás jugadores. Complete el calculateRankmétodo en la Playerclase para implementarlo.
+Espera :11. El calculateRankmétodo debe aceptar una matriz de objetos que representen a todos los jugadores conectados y devolver la cadena Rank: currentRanking/totalPlayers. Por ejemplo, en un juego con dos jugadores, si el jugador A tiene una puntuación de 3 y el jugador B tiene una puntuación de 5, calculateRankel jugador A debe devolver Rank: 2/2.
+Espera :12. Los jugadores pueden colisionar con un objeto coleccionable. Completa el collisionmétodo Player.mjspara implementarlo.
+Espera :13. El collisionmétodo debe aceptar el objeto de un objeto coleccionable como argumento. Si el avatar del jugador interseca con el objeto, el collisionmétodo debe devolver `<sub><sub> true".
+Espera :14. Todos los jugadores se mantienen sincronizados.
+Espera :15. Los jugadores pueden desconectarse del juego en cualquier momento.
+Espera :16. Evitar que el cliente intente adivinar/detectar el tipo MIME.
+Espera :17. Prevenir ataques de secuencias de comandos entre sitios (XSS).
+Espera :18. Nada del sitio web se almacena en caché en el cliente.
+Espera :19. Los encabezados indican que el sitio utiliza "PHP 7.4.3" aunque no es así (como medida de seguridad).
+
+ayúdame y comleta todos los puntos para poder pasar la prueba
